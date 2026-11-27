@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NusaData — Indonesia in Numbers. Population, economy, education, health and provinces, with sources and years on every figure.">
+<title>NusaData — Indonesia in Numbers</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-text"><strong>NusaData</strong><em>Indonesia in Numbers</em></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-nav="overview">Overview</a>
+      <a href="#/population" data-nav="population">Population</a>
+      <a href="#/economy" data-nav="economy">Economy</a>
+      <a href="#/education" data-nav="education">Education</a>
+      <a href="#/health" data-nav="health">Health</a>
+      <a href="#/provinces" data-nav="provinces">Provinces</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+    </nav>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-mobile">Menu</button>
+  </div>
+  <nav id="site-nav-mobile" class="mobile-nav" aria-label="Sections (mobile)" hidden>
+    <a href="#/">Overview</a>
+    <a href="#/population">Population</a>
+    <a href="#/economy">Economy</a>
+    <a href="#/education">Education</a>
+    <a href="#/health">Health</a>
+    <a href="#/provinces">Provinces</a>
+    <a href="#/sources">Sources</a>
+  </nav>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>NusaData</strong> is an independent, original statistics site. It is not affiliated with
+    Statistics Indonesia (BPS) or any government body. Every figure names its source and year;
+    provincial populations are rounded estimates — see <a href="#/sources">Sources &amp; methods</a>.</p>
+    <p>Figures: Statistics Indonesia (BPS) and the Ministry of Health, mostly 2024. Built as a static site — no tracking, no network requests.</p>
+  </div>
+</footer>
+</body>
+</html>
